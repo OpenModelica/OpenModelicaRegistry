@@ -61,3 +61,6 @@ SciMLBase = "0bca4576-84f4-4d90-8ffe-ffa030f20462"
 ["1.3-2"]
 LinearSolve = "7ed4a6bd-45f5-4d41-b270-4a48e9bafcae"
 SciMLLogging = "a6db7da4-7206-11f0-1eab-35f2a5dbe1d1"
+
+["2.2.2-2"]
+Serialization = "9e88b42a-f829-5b0c-bbe9-9e923198166b"
